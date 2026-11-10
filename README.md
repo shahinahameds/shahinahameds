@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hello, I'm Shahin<br>● Pursuing BTech in Computer Science Engineering<br>● AIML Enthusiast<br>● Also love to explore the world
+Hello, I'm Shahin<br>● Pursuing BTech in Computer Science Engineering at JSSSTU<br>● AIML Enthusiast<br>● Also love to explore the world
 
 
 ## 🌐 Socials:
