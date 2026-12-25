@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hello, I'm Shahin<br>●🎓Pursuing BTech in Computer Science Engineering at JSSSTU'30<br>●🛡️ Exploring Distributed Systems, Cloud Infrastructure & Cybersecurity / AI Security <br>●🔭 Currently learning Linux, Computer Networking (CompTIA N10-009), Python & Git<br>● Also love to explore the world
+Hello, I'm Shahin<br>●🎓Pursuing BTech in Computer Science Engineering at JSSSTU'30<br>●🛡️ Exploring Distributed Systems, Cloud Infrastructure & Cybersecurity / AI Security <br>●🔭 Currently learning Linux, Computer Networking, Computer Security, Python & Git<br>● Also love to explore the world
 
 
 ## 🌐 Socials:
